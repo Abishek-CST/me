@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For You ❤️</title>
+  <meta name="description" content="A little corner of the internet made with love.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="loader">
+    <div class="loader-heart">♥</div>
+    <p>Love is Blooming...</p>
+  </div>
+
+  <div class="floating-hearts" id="floatingHearts"></div>
+
+  <nav class="nav">
+    <a class="logo" href="https://drive.google.com/file/d/1KNSmSMUWmFYq3ecc7IAeqfLgUs3Rzuqp/view?usp=drivesdk">♡ FOREVER</a>
+    <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="false" onclick="unlockSound()">Enable sound</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#story">Our Story</a>
+      <a href="#memories">Poems</a>
+      <a href="#reasons">Reasons</a>
+      <a href="#letter">Letter</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow"></div>
+      <div class="hero-content">
+        <span class="eyebrow">This tells you howmuch i love you</span>
+        <h1>You are my<br><em>FAVOURITE</em> dream.</h1>
+        <p class="hero-text">
+          Some people become memories. Some become chapters.
+          And then there are people who make the whole story worth reading.
+        </p>
+        <div class="hero-buttons">
+          <a class="btn primary" href="#letter">Open your letter ♥</a>
+          <a class="btn ghost" href="#memories">Explore our story</a>
+        </div>
+      </div>
+      <div class="scroll-note">scroll slowly ↓</div>
+    </section>
+
+    <section class="intro section">
+      <span class="section-kicker">For the person who means a little more</span>
+      <h2>This isn't just a website.</h2>
+      <p>
+        It's a tiny digital place where every section holds a thought,
+        every animation hides a feeling, and every word is meant for one person.
+      </p>
+    </section>
+
+    <section class="story section" id="story">
+      <div class="section-heading">
+        <span class="section-kicker">Chapter one</span>
+        <h2>Our little story</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-dot">♡</div>
+          <div class="timeline-card" data-audio="1.mp3" onmouseover="playSound('1.mp3')"
+             onmouseout="stopSound()">
+           
+            <span>01 · The beginning</span>
+            <h3>It started with a moment.</h3>
+            <p>Firstly I saw you in the Subra tution.</p>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-dot">♡</div>
+          <div class="timeline-card" data-audio="2.mp3" onmouseover="playSound('2.mp3')"
+             onmouseout="stopSound()">
+            <span>02 · The little things</span>
+            <h3>Then came the memories.</h3>
+            <p>Every day i waite for you at the bench which is in the front of my tution. Each time i saw you i admair and i newly born again and again. Until now you are my energy source when i fell tiered I see your picture and eneargized.
+              I get a happiness when you smile and you are not only beautiful but also somting another. You are the positive vibe. your very very beautiful by your qualites.
+            </p>
+          </div>
+        </article>
+
+        <article class="timeline-item" >
+          <div class="timeline-dot">♡</div>
+          <div class="timeline-card" data-audio="3.mp3" onmouseover="playSound('3.mp3')"
+             onmouseout="stopSound()">
+            <span>03 · I lost my GEM.</span>
+            <h3>I saw you last time.</h3>
+            <p>I never except that, that is the last time I see you. But unfortunately I am unable to see you until now. When you leave from my life the darkenss surrounded me.
+              The day 20 <sup>th</sup>Dec 2023 The last day of mora exam which i saw you last when you return to home with your brother after the exam. You left from my life but 
+              love is not left.
+            </p>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-dot">♡</div>
+          <div class="timeline-card" data-audio="4.mp3" onmouseover="playSound('4.mp3')"
+             onmouseout="stopSound()">
+            <span>04 · I find you</span>
+            <h3>Where I find you </h3>
+            <p>Some stories don't need a perfect ending. They just need another beautiful chapter. Like that after a year i saw your profile in instagram. Firstly 
+              i fear to send a request. After a month i send a request. You accept my request. That time there is a no word to describe how much i feel happy.
+              After a moth i msg you and introduce my self on 22 nd june.
+            </p>
+          </div>
+        </article>
+
+         <article class="timeline-item">
+          <div class="timeline-dot">♡</div>
+          <div class="timeline-card" data-audio="5.mp3" onmouseover="playSound('5.mp3'); showImage('hiddenImage05')"
+             onmouseout="stopSound(); hideImage('hiddenImage05')">
+            <span>05 · I LOVE YOU</span>
+            <h3>I open my heart </h3>
+            <p>On 14 <sup>th</sup> november i propose my love but you reject me. But you don't hurt me you handle me like a baby. You understand me that day you send a 
+              30 minutes for me and talk to me. You convince me and advise me to be a great one. I always thankful for that but Until now also I am unable to forget you. I love You FOREVER.
+            </p>
+            <img id="hiddenImage05" src="1.jpeg" alt="Special moment" style="max-width: 100%; margin-top: 15px; border-radius: 8px; display: none;">
+          </div>
+        </article>
+
+         <article class="timeline-item">
+          <div class="timeline-dot">♡</div>
+          <div class="timeline-card" data-audio="6.mp3" onmouseover="playSound('6.mp3')"
+             onmouseout="stopSound()">
+            <span>06 · Angle has disapperd</span>
+            <h3>I lost me </h3>
+            <p> I only talk with you through instagram. I have a satisfaction through that you are well you live happily
+              but one day suddenly you disappear from insta and my life also. I am unable to find you anywhere. I miss you so much.
+              But I never stop to searching you and nerver stop to love you. I am always waiting for you. I am always thinking about you. 
+              I am always loving you FOREVER.
+
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="memories section" id="memories">
+      <div class="section-heading center">
+        <span class="section-kicker">Chapter two</span>
+        <h2>Little pieces For you</h2>
+       
+      </div>
+
+      <div class="photo-grid">
+        <figure class="photo-card">
+          <img src="4.jpeg" alt="Our memory" onerror="this.src='https://placehold.co/700x900/f4d7d9/6d3038?text=Your+Photo+1'">
+          <figcaption><strong>That smile.</strong><small>A moment worth keeping.</small></figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="2.jpeg" alt="Our memory" onerror="this.src='https://placehold.co/700x700/f7e5df/6d3038?text=Your+Photo+2'">
+          <figcaption><strong>The god's gift.</strong><small>The ordinary became special.</small></figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="3.jpeg" alt="Our memory" onerror="this.src='https://placehold.co/700x700/e8d9e8/6d3038?text=Your+Photo+3'">
+          <figcaption><strong> Truely love you.</strong><small>I am always close to you.</small></figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="7.jpeg" alt="Our memory" onerror="this.src='https://placehold.co/1000x650/f0d5d0/6d3038?text=Your+Photo+4'">
+          <figcaption><strong>Without You.</strong><small>I lost my way.</small></figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="5.jpeg" alt="Our memory" onerror="this.src='https://placehold.co/700x900/f4e5d0/6d3038?text=Your+Photo+5'">
+          <figcaption><strong>Forever memories.</strong><small>Moments that last forever.</small></figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="6.jpeg" alt="Our memory" onerror="this.src='https://placehold.co/700x900/f7d5c0/6d3038?text=Your+Photo+6'">
+          <figcaption><strong>With all my heart.</strong><small>Always yours.</small></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="reasons section" id="reasons">
+      <div class="section-heading center">
+        <span class="section-kicker">Chapter three</span>
+        <h2>Reasons I adore you</h2>
+      </div>
+
+      <div class="reason-grid">
+        <div class="reason"><span>01</span><h3>Your Face</h3><p>It can turn an ordinary moment into one I want to remember.</p></div>
+        <div class="reason"><span>02</span><h3>Your Heart</h3><p>The kindness you carry says more than a thousand words.</p></div>
+        <div class="reason"><span>03</span><h3>Your Smile</h3><p>One of those sounds that makes everything feel lighter.</p></div>
+        <div class="reason"><span>04</span><h3>The Little Things</h3><p>The tiny details about you are often the things I love most.</p></div>
+        <div class="reason"><span>05</span><h3>Being You</h3><p>You don't have to be perfect. You just have to be you.</p></div>
+        <div class="reason"><span>06</span><h3>Simply You</h3><p>Because somehow, among billions of people, you became my favorite.</p></div>
+      </div>
+    </section>
+
+    <section class="counter section">
+      <div class="counter-inner">
+        <span class="section-kicker">A reminder</span>
+        <h2>Until the next special day...</h2>
+        <div class="countdown" id="countdown">
+          <div><strong id="days">00</strong><span>Days</span></div>
+          <div><strong id="hours">00</strong><span>Hours</span></div>
+          <div><strong id="minutes">00</strong><span>Minutes</span></div>
+          <div><strong id="seconds">00</strong><span>Seconds</span></div>
+        </div>
+        <label class="date-label">
+          Set the special date:
+          <input type="datetime-local" id="specialDate">
+        </label>
+      </div>
+    </section>
+
+    <section class="letter section" id="letter">
+      <div class="letter-paper">
+        <div class="paper-decoration">✦</div>
+        <span class="section-kicker">The final chapter</span>
+        <h2>A letter for you</h2>
+        <div class="letter-line"></div>
+
+        <div class="typewriter" id="letterText"></div>
+
+        <button class="btn primary" id="revealBtn">There is one more thing... ♥</button>
+        <div class="secret" id="secret">
+          <div class="big-heart">♥</div>
+          <h3>If I could choose again...</h3>
+          <p>I would still choose the moments that I am with you. I choose my A/L tution life.
+            I am wating in the bench in front of my tution. I am waiting for you. I am waiting for your smile.
+
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="final section">
+      <div class="final-content">
+        <div class="heart-pulse">♥</div>
+        <h2>And that's the whole point.</h2>
+        <p>Not a perfect website. Not perfect words.<br>Just something made with a very real feeling.</p>
+        <a href="#home" class="back-top">Back to the beginning ↑</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Made with too much love ♡
+  </footer>
+
+  <audio id="audioPlayer" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
